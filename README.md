@@ -21,4 +21,3 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wass08&show_icons=true&locale=en&layout=compact" alt="wass08" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wass08&show_icons=true&locale=en" alt="wass08" /></p>
