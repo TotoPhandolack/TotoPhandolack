@@ -19,5 +19,5 @@
 
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wass08&show_icons=true&locale=en&layout=compact" alt="wass08" /></p>
+<p><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=TotoPhandolack&layout=compact&langs_count=8&hide=vue&locale=en" alt="Top languages" /></p>
 
