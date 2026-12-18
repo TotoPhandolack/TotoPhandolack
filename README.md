@@ -10,7 +10,7 @@
 
 - 📫 How to reach me **totophandolack915@gmail.com**
 
-- ⚡ Fun fact **I am very funny**
+- ⚡ Fun fact **I am very friendly**
 
 
 <h3 align="left">Connect with me:</h3>
